@@ -234,6 +234,8 @@ website:
             contents:
               - text: "Workshop Setup"
                 href: workshops/setup.md
+              - text: "Previous Workshops and Hackathons"
+                href: workshops/previous-workshops.qmd
           - text: "Cloud Environment Setup"
             href: environment-setup/index.qmd
           - text: "Privacy Policy"
