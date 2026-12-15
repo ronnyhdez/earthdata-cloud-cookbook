@@ -221,8 +221,6 @@ website:
                 href: contributing/setup.qmd
               - text: "Workflows"
                 href: contributing/workflow.qmd
-              - text: "Troubleshooting"
-                href: contributing/troubleshooting.md
               - text: "Computing Environment"
                 href: contributing/environment.qmd
           - section: "Workshops & Hackathons"
