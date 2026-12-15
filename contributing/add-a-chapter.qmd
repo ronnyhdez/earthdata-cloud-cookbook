@@ -7,8 +7,12 @@ whole new chapter, or editing one that's already there.
 
 ## Add a chapter
 
-1.  Start from one of the [notebook templates](index.qmd#notebook-templates), or bring
-    your own.
+1.  Start from one of our notebook templates (don't start from a blank
+    file — this keeps new chapters consistent with the rest of the
+    Cookbook):
+    -   [Python Jupyter Notebook Template](templates/notebook-template-python-jupyter.ipynb)
+    -   [Python Quarto Template](templates/notebook-template-python-quarto.qmd)
+    -   [R Quarto Template](templates/notebook-template-r-quarto.qmd)
 2.  Create a branch.
 3.  Set up your environment (`uv` or `conda`).
 4.  Make your edits / write your content.
