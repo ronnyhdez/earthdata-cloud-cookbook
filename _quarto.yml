@@ -225,8 +225,6 @@ website:
                 href: contributing/quarto-website-tutorial.md
               - text: "Troubleshooting"
                 href: contributing/troubleshooting.md
-              - text: "Community Guidelines"
-                href: contributing/community.md
               - text: "Computing Environment"
                 href: contributing/environment.qmd
           - section: "Workshops & Hackathons"
@@ -236,6 +234,8 @@ website:
                 href: workshops/setup.md
               - text: "Previous Workshops and Hackathons"
                 href: workshops/previous-workshops.qmd
+          - text: "Community Resources"
+            href: community-resources.md
           - text: "Cloud Environment Setup"
             href: environment-setup/index.qmd
           - text: "Privacy Policy"
