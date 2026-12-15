@@ -213,16 +213,12 @@ website:
           - section: "Contributing"
             href: contributing/index.qmd
             contents:
-              - text: "Calendaring and Project Management"
-                href: contributing/calendar-project-management.qmd
-              - text: "Onboarding Mentors"
-                href: contributing/onboarding.qmd
               - text: "Setup"
                 href: contributing/setup.qmd
+              - text: "Add or Edit a Chapter"
+                href: contributing/add-a-chapter.qmd
               - text: "Workflows"
                 href: contributing/workflow.qmd
-              - text: "Computing Environment"
-                href: contributing/environment.qmd
           - section: "Workshops & Hackathons"
             href: workshops/index.qmd
             contents:
@@ -232,10 +228,18 @@ website:
                 href: workshops/previous-workshops.qmd
           - text: "Community Resources"
             href: community-resources.md
+          - section: "Team & Program Resources"
+            contents:
+              - text: "Calendaring and Project Management"
+                href: team-program-resources/calendar-project-management.qmd
+              - text: "Onboarding Mentors"
+                href: team-program-resources/onboarding.qmd
+              - text: "Computing Environment"
+                href: team-program-resources/environment.qmd
           - text: "Cloud Environment Setup"
             href: environment-setup/index.qmd
-          - text: "Privacy Policy"
-            href: privacy.qmd
+      - text: "Privacy Policy"
+        href: privacy.qmd
 
 format:
   html:

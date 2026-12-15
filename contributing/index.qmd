@@ -31,3 +31,7 @@ To help contributors get started quickly, we provide starter templates for new n
 - [R Quarto Template](templates/notebook-template-r-quarto.qmd) - for `.qmd` documents using R
 
 Copy the appropriate template into the relevant section of the Cookbook (e.g., `how-tos` or `tutorials`), and then edit it to add your content.
+
+## Work in progress
+
+Don't create an `in-development/` folder or commit a stagnant draft file. If you're starting a notebook that isn't ready for review, open a **draft pull request** instead. A draft PR stays out of the published site until it's ready, and gives you a place to document ideas, open questions, and review discussion in one spot — attached to the actual work, instead of a file nobody revisits.

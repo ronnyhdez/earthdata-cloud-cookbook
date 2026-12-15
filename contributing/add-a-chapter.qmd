@@ -1,0 +1,29 @@
+---
+title: Add or Edit a Chapter
+---
+
+There are two ways to contribute content to the Cookbook: adding a
+whole new chapter, or editing one that's already there.
+
+## Add a chapter
+
+1.  Start from one of the [notebook templates](index.qmd#notebook-templates), or bring
+    your own.
+2.  Create a branch.
+3.  Set up your environment (`uv` or `conda`).
+4.  Make your edits / write your content.
+5.  Render it locally to check it and generate output — this updates
+    files under `_freeze/`.
+6.  Commit and push, **including the `_freeze/` changes**, so GitHub
+    Pages shows your rendered output without re-running your code.
+7.  Open a pull request.
+
+## Edit a chapter
+
+1.  Create a branch.
+2.  Set up your environment (`uv` or `conda`).
+3.  Make your edits.
+4.  Render it locally to confirm it still works — again, this updates
+    `_freeze/`.
+5.  Commit and push, including the `_freeze/` changes.
+6.  Open a pull request.
