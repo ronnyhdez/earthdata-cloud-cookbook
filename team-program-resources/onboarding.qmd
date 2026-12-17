@@ -1,5 +1,5 @@
 ---
-title: Onboarding Mentors
+title: "Mentor onboarding"
 ---
 
 We expect many contributors are folks who are part of the NASA Openscapes Mentor Community, involved in user support services at the NASA EOSDIS Distributed Active Archive Centers (DAACs). This page is onboarding information for these Mentors. Further chapters describe how to onboard to all the tech and workflows that everyone can use to contribute to the Cookbook.

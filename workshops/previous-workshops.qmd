@@ -1,5 +1,5 @@
 ---
-title: Previous Workshops and Hackathons
+title: "Past events & materials"
 ---
 
 The following is a list of past workshops or hackathons we have hosted with links to their respective e-books.
@@ -86,3 +86,7 @@ The **Cloud Hackathon: Transitioning Earthdata Workflows to the Cloud** is a vir
 2.  **Enable** science and applications workflows in the cloud that leverage NASA Earth Observations and capabilities (services) from within the NASA Earthdata Cloud, hosted in Amazon Web Services (AWS) cloud, thus increasing NASA Earthdata data utility and meaningfulness for science and applications use cases.
 
 3.  **Foster community engagement** utilizing Earthdata cloud tools and services in support of open science and open data.
+
+## Community examples from past events
+
+See [Community Resources](../community-resources.md) for a participant-contributed Binder example from the 2021 Cloud Hackathon.

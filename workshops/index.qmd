@@ -2,7 +2,7 @@
 title: Workshops & Hackathons
 ---
 
-We develop tutorials for teaching events that each have their own e-book. Tutorials are developed to teach open science and Cloud workflows for specific audiences. They are a snapshot in time as workflows with NASA Earthdata Cloud emerge and evolve. We will be updating [How-To Guides](../how-tos/index.qmd) as more stable ("source") instruction as we develop and learn from the teachings below.
+We develop tutorials for teaching events that each have their own e-book. Tutorials are developed to teach open science and Cloud workflows for specific audiences. They are a snapshot in time as workflows with NASA Earthdata Cloud emerge and evolve. We will be updating the How-To Guides section as more stable ("source") instruction as we develop and learn from the teachings below.
 
-- [Workshop Setup](setup.md): get oriented and set up the JupyterHub environment we use in our tutorials.
-- [Previous Workshops and Hackathons](previous-workshops.qmd): a list of past workshops and hackathons we've hosted, with links to their e-books.
+- [Prepare for a workshop](setup.md): get oriented and set up the JupyterHub environment we use in our tutorials.
+- [Past events & materials](previous-workshops.qmd): a list of past workshops and hackathons we've hosted, with links to their e-books.

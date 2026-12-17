@@ -1,5 +1,5 @@
 ---
-title: Contributing
+title: "Contribute to the Cookbook"
 ---
 
 The NASA Openscapes Mentor Community collaborates to create this Cookbook, with an eye towards how others could collaborate with us in the future.
@@ -7,13 +7,16 @@ The NASA Openscapes Mentor Community collaborates to create this Cookbook, with 
 ## If you want to…
 
 | If you want to… | Start here |
-|----|----|
-| Fix a typo or small text issue | Use the "Edit this page" link at the top of any page |
-| Add a new notebook | [Add or Edit a Chapter](add-a-chapter.qmd) |
-| Update or fix an existing notebook or page | [Add or Edit a Chapter](add-a-chapter.qmd) |
-| Set up your local environment | [Setup](setup.qmd) |
-| Share work that isn't ready for review | Open a draft pull request (see [Work in progress](#work-in-progress) below) |
-| Understand the full git/Quarto workflow | [Workflows](workflow.qmd) |
+| --- | --- |
+| Report a typo, broken link, or confusing explanation | [Get help & connect](../community/get-help.qmd) |
+| Fix wording or a link yourself | [Make a small edit](small-edit.qmd) |
+| Improve or repair an existing example | [Edit an existing recipe](edit-recipe.qmd) |
+| Suggest a new recipe | [Discuss an idea](../community/get-help.qmd) |
+| Contribute a new recipe | [Quick guide](add-a-chapter.qmd#quick-guide) · [Step-by-step guide](add-a-chapter.qmd#step-by-step-guide) |
+| Find writing conventions or a template | [Writing guidelines & templates](writing-guidelines.qmd) |
+| Test a recipe or review a contribution | [Test & review contributions](review.qmd) |
+
+Several guides are outlines while we reorganize this section. For existing instructions, see [Contributor setup](setup.qmd) and the [Git and Quarto workflow](workflow.qmd). For work that is not ready for review, see [Work in progress](#work-in-progress).
 
 ## How we work
 

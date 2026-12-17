@@ -1,12 +1,12 @@
 ---
-title: Add or Edit a Chapter
+title: "Add a new recipe"
 ---
 
-There are two ways to contribute content to the Cookbook: adding a
-whole new chapter, or editing one that's already there.
+This guide will help you contribute a new tutorial or how-to recipe. Use the [quick guide](#quick-guide) for a checklist, or the [step-by-step guide](#step-by-step-guide) for the planned walkthrough. To change existing content, see [Edit an existing recipe](edit-recipe.qmd).
 
-## Add a chapter
+## Quick guide
 
+<!-- Existing checklist retained for the structure pass; review execution and output guidance in the content pass. -->
 1.  Start from one of our notebook templates (don't start from a blank
     file — this keeps new chapters consistent with the rest of the
     Cookbook):
@@ -22,12 +22,17 @@ whole new chapter, or editing one that's already there.
     Pages shows your rendered output without re-running your code.
 7.  Open a pull request.
 
-## Edit a chapter
 
-1.  Create a branch.
-2.  Set up your environment (`uv` or `conda`).
-3.  Make your edits.
-4.  Render it locally to confirm it still works — again, this updates
-    `_freeze/`.
-5.  Commit and push, including the `_freeze/` changes.
-6.  Open a pull request.
+## Step-by-step guide
+
+This walkthrough will expand the quick guide with commands, expected results, and common problems.
+
+Planned content:
+
+- Decide where the recipe fits and discuss the idea if helpful.
+- Choose a template and prepare a branch or fork and environment.
+- Write the recipe and add it to the Cookbook navigation.
+- Execute the example, preview the page, and identify the outputs to commit for each file format.
+- Open a pull request, request review, and respond to feedback.
+
+For now, see [Contributor setup](setup.qmd), the [existing workflow](workflow.qmd), and [Writing guidelines & templates](writing-guidelines.qmd).
